@@ -51,8 +51,8 @@ Luego, en la aplicación:
 ## Capturas
 
 <p align="center">
-  <img src="screenshots/ventana-principal.jpg" alt="Ventana principal" width="49%">
-  <img src="screenshots/confirmacion.jpg" alt="Confirmación de borrado" width="49%">
+  <img src="screenshots/ventana-principal-v2.jpg" alt="Ventana principal" width="49%">
+  <img src="screenshots/confirmacion-v2.jpg" alt="Confirmación de borrado" width="49%">
 </p>
 
 ## Autor

@@ -51,8 +51,8 @@ Then, in the app:
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/ventana-principal.jpg" alt="Main window" width="49%">
-  <img src="screenshots/confirmacion.jpg" alt="Erase confirmation" width="49%">
+  <img src="screenshots/ventana-principal-v2.jpg" alt="Main window" width="49%">
+  <img src="screenshots/confirmacion-v2.jpg" alt="Erase confirmation" width="49%">
 </p>
 
 ## Author
