@@ -50,9 +50,10 @@ Then, in the app:
 
 ## Screenshots
 
-![Main window](screenshots/ventana-principal.jpg)
-
-![Erase confirmation](screenshots/confirmacion.jpg)
+<p align="center">
+  <img src="screenshots/ventana-principal.jpg" alt="Main window" width="49%">
+  <img src="screenshots/confirmacion.jpg" alt="Erase confirmation" width="49%">
+</p>
 
 ## Author
 

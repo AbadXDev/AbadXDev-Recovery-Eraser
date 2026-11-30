@@ -50,9 +50,10 @@ Luego, en la aplicación:
 
 ## Capturas
 
-![Ventana principal](screenshots/ventana-principal.jpg)
-
-![Confirmación de borrado](screenshots/confirmacion.jpg)
+<p align="center">
+  <img src="screenshots/ventana-principal.jpg" alt="Ventana principal" width="49%">
+  <img src="screenshots/confirmacion.jpg" alt="Confirmación de borrado" width="49%">
+</p>
 
 ## Autor
 
