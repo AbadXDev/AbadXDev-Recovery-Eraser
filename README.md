@@ -1,6 +1,8 @@
+🌐 **Español** · [English](README.en.md)
+
 # AbadXDev Recovery Eraser
 
-![Icono](screenshots/icono.png)
+<img src="screenshots/icono.png" alt="Icono" width="128">
 
 Herramienta gratuita para Mac que borra un iPhone o iPad y lo restaura **manteniendo su versión de iOS actual**, usando el modo de recuperación cercana (Nearby Recovery).
 
