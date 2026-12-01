@@ -15,9 +15,22 @@ Herramienta gratuita para Mac que borra un iPhone o iPad y lo restaura **manteni
 
 ## Equipos soportados
 
-- iPhone 15 – iPhone 17 Pro Max
-- iPad 8 – iPad M5
-- iOS 18 – 26.x
+- iPhone Duo
+- iPhone 18 Pro Max
+- iPhone 18 Pro
+- iPhone 17 (todos los modelos)
+- iPhone Air
+- iPhone 16e
+- iPhone 16 (todos los modelos)
+- iPhone 15 Pro (todos los modelos)
+- iPad Pro (M4 y M5)
+- iPad Pro de 12,9″ (5.ª–6.ª generación)
+- iPad Pro de 11″ (3.ª–4.ª generación)
+- iPad Air (M2, M3 y M4)
+- iPad Air (5.ª generación)
+- iPad mini (A17 Pro)
+- iPad (A16)
+- iOS / iPadOS 18 – 27.x+
 
 ## Requisitos
 

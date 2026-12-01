@@ -15,9 +15,22 @@ A free Mac tool that erases an iPhone or iPad and restores it **keeping its curr
 
 ## Supported devices
 
-- iPhone 15 – iPhone 17 Pro Max
-- iPad 8 – iPad M5
-- iOS 18 – 26.x
+- iPhone Duo
+- iPhone 18 Pro Max
+- iPhone 18 Pro
+- iPhone 17 models
+- iPhone Air
+- iPhone 16e
+- iPhone 16 models
+- iPhone 15 Pro models
+- iPad Pro (M4 and M5) models
+- iPad Pro 12.9-inch (5th–6th generation)
+- iPad Pro 11-inch (3rd–4th generation)
+- iPad Air (M2, M3, and M4) models
+- iPad Air (5th generation)
+- iPad mini (A17 Pro)
+- iPad (A16)
+- iOS / iPadOS 18 – 27.x+
 
 ## Requirements
 
