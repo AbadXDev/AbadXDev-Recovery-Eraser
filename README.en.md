@@ -8,6 +8,9 @@
 
 A free Mac tool that erases an iPhone or iPad and restores it **keeping its current iOS version**, using Nearby Recovery mode.
 
+> [!NOTE]
+> **Tool only, no source code:** this repository distributes only the compiled, ready-to-use app. The source code is not published, so it cannot be reviewed or built from here.
+
 > **Important:** this tool only restores. **It does not bypass anything and does not remove iCloud or Activation Lock.** Use it only with your own devices: erasing permanently deletes all data on the device.
 
 ## Supported devices

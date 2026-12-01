@@ -8,6 +8,9 @@
 
 Herramienta gratuita para Mac que borra un iPhone o iPad y lo restaura **manteniendo su versión de iOS actual**, usando el modo de recuperación cercana (Nearby Recovery).
 
+> [!NOTE]
+> **Solo herramienta, sin código fuente:** este repositorio distribuye únicamente la app compilada y lista para usar. El código fuente no se publica, por lo que no se puede revisar ni compilar desde aquí.
+
 > **Importante:** esta herramienta solo restaura. **No hace bypass y no quita iCloud ni Activation Lock.** Úsala solo con equipos tuyos: el borrado elimina todos los datos del equipo de forma permanente.
 
 ## Equipos soportados
