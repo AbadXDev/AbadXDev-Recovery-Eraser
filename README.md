@@ -61,7 +61,7 @@ Luego, en la aplicación:
 
 1. Espera a que el equipo aparezca (la búsqueda arranca sola al abrir la app).
 2. Haz clic en **«Borrar equipo»**.
-3. Escribe **BORRAR** para confirmar.
+3. Confirma con el botón **«Borrar»**.
 4. Ingresa el código de 6 dígitos que muestra el iPhone, y listo.
 
 ## Capturas

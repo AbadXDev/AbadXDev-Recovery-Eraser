@@ -61,7 +61,7 @@ Then, in the app:
 
 1. Wait for the device to appear (search starts automatically when the app opens).
 2. Click **"Erase device"**.
-3. Type **ERASE** to confirm.
+3. Confirm with the **"Erase"** button.
 4. Enter the 6-digit code shown on the iPhone, and you're done.
 
 ## Screenshots
